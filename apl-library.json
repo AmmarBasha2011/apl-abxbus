@@ -1,0 +1,20 @@
+{
+  "name": "abxbus",
+  "package": "abxbus",
+  "version": "1.0.0",
+  "title": "مكتبة abxbus — مكتبة abxbus للغة APL للغة APL",
+  "description": "مكتبة abxbus للغة APL. كلمات عربية للغة APL تلف حزمة abxbus.",
+  "entry": "abxbus_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "abxbus"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "abxbus"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-abxbus"
+}
