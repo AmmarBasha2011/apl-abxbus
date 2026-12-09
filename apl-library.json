@@ -3,7 +3,7 @@
  "package": "abxbus",
  "version": "1.0.0",
  "title": "مكتبة abxbus للغة APL",
- "description": "مكتبة abxbus للغة APL. كلمات عربية للغة APL تلف حزمة abxbus.",
+ "description": "ناقل أحداث مبني على Pydantic بأسماء عربية: أحداث غير متزامنة، وانتظارها، والتحقق من بياناتها.",
  "entry": "abxbus_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
