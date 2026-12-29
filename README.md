@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة abxbus للغة APL
 
 مكتبة abxbus للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `abxbus`.
